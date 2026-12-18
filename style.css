@@ -1,0 +1,81 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(160deg, #1e3a8a, #38bdf8);
+  color: #0f172a;
+}
+
+.container {
+  max-width: 520px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 { margin-top: 0; text-align: center; }
+h3 { margin: 1.5rem 0 0.5rem; font-size: 1rem; }
+
+.search { display: flex; gap: 0.5rem; }
+.search input { flex: 1; }
+
+input, button {
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover { background: #1d4ed8; }
+button.secondary { background: #e2e8f0; color: #0f172a; font-size: 0.9rem; }
+button.secondary:hover { background: #cbd5e1; }
+
+.toolbar { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
+
+.status { min-height: 1.4rem; text-align: center; color: #475569; margin: 0.8rem 0; }
+.status.error { color: #dc2626; }
+
+.current { text-align: center; }
+.current h2 { margin: 0.2rem 0; }
+.big { display: flex; justify-content: center; align-items: center; gap: 0.8rem; }
+.icon { font-size: 3.5rem; }
+.temp { font-size: 3rem; font-weight: 700; }
+.desc { margin: 0.2rem 0 1rem; color: #475569; }
+
+.details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+.details div { background: #f1f5f9; border-radius: 8px; padding: 0.6rem; }
+.details span { display: block; font-size: 0.75rem; color: #64748b; }
+
+.forecast { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; }
+.day {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 0.6rem 0.2rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
+.day .d-icon { font-size: 1.6rem; display: block; }
+.day .range { display: block; color: #475569; font-size: 0.75rem; }
+
+.recent { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+  border-radius: 999px;
+}
+.chip:hover { background: #c7d2fe; }
+
+@media (max-width: 480px) {
+  .container { margin: 0; border-radius: 0; min-height: 100vh; }
+}
